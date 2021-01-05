@@ -1,5 +1,6 @@
 Welcome to the OutFox-hu wiki!
 This is the Hungarian translation of Stepmania Outfox Dance-mat programm.
+
 For Hungarian people:
 
 Sziasztok! Ez a magyar fordítása a Stepmania Outfox táncszőnyeg programnak.
